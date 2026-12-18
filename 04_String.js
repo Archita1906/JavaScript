@@ -10,4 +10,9 @@ console.log(`My name is ${name} and he is ${age} years old`);
 
 //Another way of declaring string using String constructor  
 const myname =new String("Archita");
+console.log(myname[1]);
+console.log(myname.__proto__);
 
+console.log(myname.toUpperCase());
+console.log(myname.charAt(2));
+console.log(myname.indexOf("A"));
